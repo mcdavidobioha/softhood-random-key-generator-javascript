@@ -22,6 +22,12 @@ A tiny tool for filling an API settings screen with believable-looking keys when
 
 Both are generated on page load, can be regenerated with a button, and copied with one click (a Bootstrap toast confirms the copy).
 
+## Screenshot
+
+![The generator running locally in Chrome, showing two sample keys and their generate and copy controls](docs/screenshots/generator.webp)
+
+The values shown are generated examples, not credentials.
+
 ## Usage
 
 Open `index.html` in any browser. No server, no build step, no network — every asset is vendored locally.
@@ -51,9 +57,9 @@ Change it if you need a different shape; nothing else depends on it.
 ## Features
 
 - Generates both keys automatically on load
-- One-click copy per field, with a toast confirmation and mobile-friendly selection fallback
+- One-click copy per field with a toast; the browser must allow clipboard access
 - Works fully offline and from `file://`
-- No dependencies to install, no framework, ~120 lines of hand-written JS
+- No dependencies to install; the page uses vanilla JavaScript and bundled Bootstrap assets
 
 ## Security
 
