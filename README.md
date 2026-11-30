@@ -1,3 +1,5 @@
+# Softhood Random Key Generator
+
 <p align="center">
   <img src="docs/banner.png" alt="API Key Generator — offline demo key strings" width="100%">
 </p>
